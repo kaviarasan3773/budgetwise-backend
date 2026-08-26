@@ -37,5 +37,9 @@ public class User {
 
     @Column(nullable = false)
     private String status;
+    
+    private String resetToken;
+
+    private LocalDateTime resetTokenExpiry;
 
 }
